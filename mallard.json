@@ -1,19 +1,19 @@
 {
-    "version": "0.41.0",
+    "version": "0.42.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/educlopez/mallard/releases/download/v0.41.0/mallard_0.41.0_windows_amd64.zip",
+            "url": "https://github.com/educlopez/mallard/releases/download/v0.42.0/mallard_0.42.0_windows_amd64.zip",
             "bin": [
                 "mallard.exe"
             ],
-            "hash": "d34a4850c29974e3e92adf74013f30eb27e67eeb2f0a49e9e51b2d9bfa9eaa9b"
+            "hash": "a6413d51ee7da6921831bfbc60f56f6b75f12ba626c95e441e2c5e9ca7eb673d"
         },
         "arm64": {
-            "url": "https://github.com/educlopez/mallard/releases/download/v0.41.0/mallard_0.41.0_windows_arm64.zip",
+            "url": "https://github.com/educlopez/mallard/releases/download/v0.42.0/mallard_0.42.0_windows_arm64.zip",
             "bin": [
                 "mallard.exe"
             ],
-            "hash": "1f6910dea130a7f95b6e9550df45e03ac583298d845b487217cadc35ef17fef2"
+            "hash": "28ca6500abb774e0b0a709a1c93830ebb1845c19f60ea373d0aa242f643dc70a"
         }
     },
     "homepage": "https://mallard.educalvolopez.com",
